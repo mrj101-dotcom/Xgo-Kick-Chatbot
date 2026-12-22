@@ -1,7 +1,7 @@
-# Garland Kick Chatbot
+# Xgo Kick Chatbot
 
-**Price: US$19 one-off — By Joel Garland — Garland AI**
-**Open source under the MIT licence — see LICENSE.**
+**Price: US$19 one-off — By Joel Garland — Xgo AI**
+**Copyright © 2026 Joel Xgo / Xgo — All Rights Reserved. See LICENSE.**
 
 A simple Kick chat bot starter. Demo only — no real Kick
 account is needed to try it.
@@ -68,7 +68,7 @@ moderator in charge.
 
 ## Open source
 
-This bot is open source under the MIT licence (see `LICENSE`,
+This bot is copyright © 2026 Joel Xgo / Xgo, All Rights Reserved (see `LICENSE`,
 Copyright (c) 2026 Joel Garland). You may use, copy, modify,
 and share it under those terms. See `OPEN_NETWORK.md` in the
 pack folder for how to run these bots as an open network.
